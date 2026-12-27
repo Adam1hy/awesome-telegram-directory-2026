@@ -93,7 +93,7 @@
 | **Telegram Explorer** | [@ExploreTelegramBot](https://t.me/ExploreTelegramBot) | 🤖 机器人 | `实时可用` | 查找bot,频道,群,贴纸等 |
 | **Telegram Store Bot** | [@storebot](https://t.me/storebot) | 🤖 机器人 | `实时可用` | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
 | **TGCN-群组频道狐🦊(不是猫)** | [@zh_groups_bot](https://t.me/zh_groups_bot) | 🤖 机器人 | `实时可用` | Telegram 中文群组频道搜索机器人 |
-| **秒搜🔍资源福利搜索@miao6bot** | [@miao6bot](https://t.me/miao6bot) · [网页版](https://miao6bot.cc/) | 🤖 机器人 | `实时可用` | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源 |
+| **秒搜🔍资源福利搜索@miao6bot** | [@miao6bot](https://t.me/miao6bot?start=seo) · [网页版](https://miao6bot.cc/) | 🤖 机器人 | `实时可用` | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组 |
 
 <a id="tools"></a>
 ## 🛠 效率工具 · 下载 · 翻译 · 群管机器人（55）
