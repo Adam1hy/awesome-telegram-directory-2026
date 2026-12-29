@@ -1,8 +1,8 @@
 {
   "stats": {
     "updatedAt": "2026-12-27",
-    "total": 182,
-    "bots": 103,
+    "total": 183,
+    "bots": 104,
     "channels": 67,
     "groups": 12
   },
@@ -634,6 +634,18 @@
       "section": "search",
       "link": "https://t.me/zh_groups_bot",
       "desc": "Telegram 中文群组频道搜索机器人",
+      "metricNum": 0,
+      "metricLabel": "实时可用",
+      "verified": true,
+      "featured": false
+    },
+    {
+      "username": "miao6bot",
+      "name": "秒搜🔍资源福利搜索@miao6bot",
+      "kind": "bot",
+      "section": "search",
+      "link": "https://t.me/miao6bot?start=seo",
+      "desc": "中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：https://miao6bot.cc/。收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组。",
       "metricNum": 0,
       "metricLabel": "实时可用",
       "verified": true,

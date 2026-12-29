@@ -1,7 +1,7 @@
 # Awesome Telegram AI, Bots & Channels Directory (2026 实时验活电报导航大全)
 
 > **全网去死链 · 零推广尾巴 · 2026-12-27 实时测活**  
-> 共实时验活收录 **182** 个优质白帽公开入口（🤖 **103** 机器人 · 📣 **67** 频道 · 💬 **12** 群组），已剔除失效死链、黑灰产广告与第三方邀请参数。
+> 共实时验活收录 **183** 个优质白帽公开入口（🤖 **104** 机器人 · 📣 **67** 频道 · 💬 **12** 群组），已剔除失效死链、黑灰产广告与第三方邀请参数。
 
 ### 🌐 在线实时搜索网页版（免翻 GitHub 表格，输入关键词秒搜）
 👉 **[https://adam1hy.github.io/awesome-telegram-directory-2026/](https://adam1hy.github.io/awesome-telegram-directory-2026/)**
@@ -55,7 +55,7 @@
 | **VEO3 Video Generation** | [@veomaxbot](https://t.me/veomaxbot) | 🤖 机器人 | `18.8K 历史` | Creating Video with Sound via Google’s VEO3 Model help? @Kristiji |
 
 <a id="search"></a>
-## 🔍 中文搜索引擎与频道索引 Bot（34）
+## 🔍 中文搜索引擎与频道索引 Bot（35）
 
 | 名称 | 链接 | 类型 | 2026 实时热度 | 简介 |
 | :--- | :--- | :---: | :---: | :--- |
@@ -93,6 +93,7 @@
 | **Telegram Explorer** | [@ExploreTelegramBot](https://t.me/ExploreTelegramBot) | 🤖 机器人 | `实时可用` | 查找bot,频道,群,贴纸等 |
 | **Telegram Store Bot** | [@storebot](https://t.me/storebot) | 🤖 机器人 | `实时可用` | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
 | **TGCN-群组频道狐🦊(不是猫)** | [@zh_groups_bot](https://t.me/zh_groups_bot) | 🤖 机器人 | `实时可用` | Telegram 中文群组频道搜索机器人 |
+| **秒搜🔍资源福利搜索@miao6bot** | [@miao6bot](https://t.me/miao6bot?start=seo) · [网页版](https://miao6bot.cc/) | 🤖 机器人 | `实时可用` | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组 |
 
 <a id="tools"></a>
 ## 🛠 效率工具 · 下载 · 翻译 · 群管机器人（55）
